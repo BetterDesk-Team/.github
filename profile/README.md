@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-betterteam.jpg" alt="BetterTeam — Open source for everyone" width="100%">
+  <img src="assets/hero-matched.jpg" alt="BetterTeam — Open source for everyone" width="100%">
 </p>
 
 <p align="center">
