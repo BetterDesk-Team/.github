@@ -37,21 +37,16 @@ Open to community feedback, issues, and real-world operator stories — come say
 
 ## Our projects
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/UNITRONIX/BetterDesk"><img src="assets/logo-betterdesk.png" alt="BetterDesk" width="360"></a><br>
-      <strong><a href="https://github.com/UNITRONIX/BetterDesk">BetterDesk</a></strong><br>
-      Self-hosted RustDesk-compatible remote desktop server (Go) + Node.js web console.<br>
-      Clients: <a href="https://github.com/UNITRONIX/BetterDesk-Client">BetterDesk-Client</a> · <a href="https://github.com/UNITRONIX/BetterDesk/wiki">Wiki</a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/UNITRONIX/BetterRDP"><img src="assets/logo-betterrdp.png" alt="BetterRDP" width="360"></a><br>
-      <strong><a href="https://github.com/UNITRONIX/BetterRDP">BetterRDP</a></strong><br>
-      Multiple concurrent Remote Desktop sessions on Windows 10 / 11 Pro — one machine, many users at once.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/UNITRONIX/BetterDesk"><img src="assets/logo-betterdesk.png" alt="BetterDesk" width="420"></a><br>
+  Self-hosted RustDesk-compatible remote desktop server (Go) + Node.js web console.<br>
+  Clients: <a href="https://github.com/UNITRONIX/BetterDesk-Client">BetterDesk-Client</a> · <a href="https://github.com/UNITRONIX/BetterDesk/wiki">Wiki</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/UNITRONIX/BetterRDP"><img src="assets/logo-betterrdp.png" alt="BetterRDP" width="420"></a><br>
+  Multiple concurrent Remote Desktop sessions on Windows 10 / 11 Pro — one machine, many users at once.
+</p>
 
 ## Join the community
 
