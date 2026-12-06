@@ -17,11 +17,50 @@ We are a small open-source collective building free software so more people can 
 
 ## Meet the team
 
-| | Name | Role |
-|---|------|------|
-| [@UNITRONIX](https://github.com/UNITRONIX) | UNITRONIX | CEO |
-| [@MrBrodacz2025](https://github.com/MrBrodacz2025) | MrBrodacz | Main helper (design & web) |
-| [@maatiir](https://github.com/maatiir) | maatiir | Hosting, networks & main helper |
+<table>
+  <tr>
+    <td width="220" valign="top">
+      <a href="https://github.com/UNITRONIX">
+        <img src="assets/team-unitronix.jpg" alt="UNITRONIX" width="200">
+      </a>
+    </td>
+    <td valign="top">
+
+### [@UNITRONIX](https://github.com/UNITRONIX) — CEO
+
+Founder and product lead. Steers BetterDesk architecture, releases, security direction, and the day-to-day roadmap so operators get a free, self-hosted remote desktop stack they can trust.
+
+    </td>
+  </tr>
+  <tr>
+    <td width="220" valign="top">
+      <a href="https://github.com/MrBrodacz2025">
+        <img src="assets/team-mrbrodacz.jpg" alt="MrBrodacz" width="200">
+      </a>
+    </td>
+    <td valign="top">
+
+### [@MrBrodacz2025](https://github.com/MrBrodacz2025) — Main helper
+
+Design and web-side partner. Helps with UI/UX, sites, and day-to-day support so the projects stay usable for both operators and the wider community.
+
+    </td>
+  </tr>
+  <tr>
+    <td width="220" valign="top">
+      <a href="https://github.com/maatiir">
+        <img src="assets/team-maatiir.jpg" alt="maatiir" width="200">
+      </a>
+    </td>
+    <td valign="top">
+
+### [@maatiir](https://github.com/maatiir) — Hosting, networks & helper
+
+Hosting and networking specialist. Brings production infrastructure experience and helps keep deployments, connectivity, and operator setups grounded in the real world.
+
+    </td>
+  </tr>
+</table>
 
 Open to community feedback, issues, and real-world operator stories — come say hi on Discord.
 
