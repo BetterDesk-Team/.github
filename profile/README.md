@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://discord.gg/MPp9hyyG97"><img alt="Discord" src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white"></a>
   <a href="https://github.com/UNITRONIX/BetterDesk"><img alt="BetterDesk" src="https://img.shields.io/badge/BetterDesk-Server-181717?logo=github&logoColor=white"></a>
+  <a href="https://github.com/UNITRONIX/BetterRDP"><img alt="BetterRDP" src="https://img.shields.io/badge/BetterRDP-Windows-0078D6?logo=github&logoColor=white"></a>
   <a href="https://github.com/UNITRONIX/BetterDesk-Client"><img alt="BetterDesk-Client" src="https://img.shields.io/badge/BetterDesk-Client-181717?logo=github&logoColor=white"></a>
   <a href="https://github.com/sponsors/UNITRONIX"><img alt="Sponsor" src="https://img.shields.io/badge/GitHub-Sponsor-ea4aaa?logo=github&logoColor=white"></a>
 </p>
@@ -36,12 +37,21 @@ Open to community feedback, issues, and real-world operator stories — come say
 
 ## Our projects
 
-| Project | What it is |
-|---------|------------|
-| [UNITRONIX/BetterDesk](https://github.com/UNITRONIX/BetterDesk) | Self-hosted RustDesk-compatible remote desktop **server in Go** + Node.js web console (devices, users, updates, browser remote) |
-| [UNITRONIX/BetterDesk-Client](https://github.com/UNITRONIX/BetterDesk-Client) | Support / agent clients — signed builds for Windows, Linux, and macOS |
-
-Docs & FAQ: [BetterDesk Wiki](https://github.com/UNITRONIX/BetterDesk/wiki)
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/UNITRONIX/BetterDesk"><img src="assets/logo-betterdesk.png" alt="BetterDesk" width="360"></a><br>
+      <strong><a href="https://github.com/UNITRONIX/BetterDesk">BetterDesk</a></strong><br>
+      Self-hosted RustDesk-compatible remote desktop server (Go) + Node.js web console.<br>
+      Clients: <a href="https://github.com/UNITRONIX/BetterDesk-Client">BetterDesk-Client</a> · <a href="https://github.com/UNITRONIX/BetterDesk/wiki">Wiki</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/UNITRONIX/BetterRDP"><img src="assets/logo-betterrdp.png" alt="BetterRDP" width="360"></a><br>
+      <strong><a href="https://github.com/UNITRONIX/BetterRDP">BetterRDP</a></strong><br>
+      Multiple concurrent Remote Desktop sessions on Windows 10 / 11 Pro — one machine, many users at once.
+    </td>
+  </tr>
+</table>
 
 ## Join the community
 
